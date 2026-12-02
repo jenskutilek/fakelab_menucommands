@@ -1,6 +1,6 @@
 [project]
 name = "fakelab_menucommands"
-version = "1.0.0"
+version = "1.0.1"
 description = "Menu command constants for fakelab"
 keywords = ["fonttools", "vfb"]
 
@@ -29,20 +29,20 @@ requires-python = ">=3.12"
 
 [dependency-groups]
 dev = [
-  "mypy >= 2.1.0",
-  "ruff >= 0.15.17",
+  "mypy >= 2.4.1",
+  "ruff >= 0.17.6",
 ]
 test = [
   "pytest-cov >= 7.1.0",
-  "pytest >= 9.1.0",
-  "tox-gh >= 1.7.1",
-  "tox-uv >= 1.35.2",
-  "tox >= 4.55.1",
+  "pytest >= 9.2.0",
+  "tox-gh >= 1.9.4",
+  "tox-uv >= 1.37.10",
+  "tox >= 4.67.19",
   { include-group = "dev" },
 ]
 
 [build-system]
-requires = ["uv_build>=0.11.21,<0.12"]
+requires = ["uv_build>=0.13.12,<0.14"]
 build-backend = "uv_build"
 
 [tool.coverage.paths]
